@@ -4,7 +4,7 @@ import { FaRegSmile } from "react-icons/fa";
 const Home = () => {
     return (
         <div className='m-5'>
-            <Button variant="contained">Contained</Button>
+            <Button variant="contained">Admin</Button>
             <FaRegSmile />
 
         </div>
